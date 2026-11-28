@@ -109,12 +109,32 @@
 
 ## 프로젝트
 
-| 프로젝트 | 소개 | 기술 |
-| :-- | :-- | :-- |
-| [**portfolio**](https://github.com/wongakim-99/portfolio) | 홈서버에서 직접 운영하는 소개 · 포트폴리오 · 블로그 사이트 | `Next.js` `NestJS` `MongoDB` |
-| [**똑똑**](https://github.com/SMU-TtokTtok/backend) | 상명대학교 리크루팅 서비스 | `Java` `Spring Boot` |
-| [**이로운**](https://github.com/CCT-BEST-OF-BEST/beneficial-be) | 충청톤 · AI 기반 초등 돌봄반 한국어 교육 플랫폼 | `FastAPI` `RAG` |
-| [**Pawpong**](https://github.com/Pawpong/pawpong_backend) | 믿을 수 있는 반려동물 브리더와 입양자 연결 서비스 | `NestJS` `MongoDB` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wongakim-99/portfolio"><img src="https://opengraph.githubassets.com/gawon/wongakim-99/portfolio" width="100%" alt="portfolio" /></a><br/>
+      <a href="https://github.com/wongakim-99/portfolio"><b>portfolio</b></a> · 홈서버에서 직접 운영하는 소개 · 포트폴리오 · 블로그 사이트<br/>
+      <sub>Next.js · NestJS · MongoDB</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SMU-TtokTtok/backend"><img src="https://opengraph.githubassets.com/gawon/SMU-TtokTtok/backend" width="100%" alt="똑똑" /></a><br/>
+      <a href="https://github.com/SMU-TtokTtok/backend"><b>똑똑</b></a> · 상명대학교 리크루팅 서비스<br/>
+      <sub>Java · Spring Boot</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CCT-BEST-OF-BEST/beneficial-be"><img src="https://opengraph.githubassets.com/gawon/CCT-BEST-OF-BEST/beneficial-be" width="100%" alt="이로운" /></a><br/>
+      <a href="https://github.com/CCT-BEST-OF-BEST/beneficial-be"><b>이로운</b></a> · 충청톤 · AI 기반 초등 돌봄반 한국어 교육 플랫폼<br/>
+      <sub>FastAPI · RAG</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wongakim-99/pawpong_backend"><img src="https://opengraph.githubassets.com/gawon/wongakim-99/pawpong_backend" width="100%" alt="Pawpong" /></a><br/>
+      <a href="https://github.com/wongakim-99/pawpong_backend"><b>Pawpong</b></a> · 믿을 수 있는 반려동물 브리더와 입양자 연결 서비스<br/>
+      <sub>NestJS · MongoDB</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -143,6 +163,12 @@
 <!-- BLOG-POSTS:END -->
 
 <p align="right"><a href="https://gawon-dev.tail7c7524.ts.net/blog">gawon-log에서 더 보기 →</a></p>
+
+<br/>
+
+## 홈서버
+
+<a href="https://gawon-dev.tail7c7524.ts.net"><img src="https://raw.githubusercontent.com/wongakim-99/wongakim-99/homeserver/homeserver.svg" width="100%" alt="홈서버 gawon-dev 상태" /></a>
 
 <br/>
 

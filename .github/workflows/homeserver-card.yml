@@ -1,0 +1,41 @@
+# 홈서버 상태 카드 SVG 를 1시간마다 그려 homeserver 브랜치에 올림
+# README 의 홈서버 칸이 이 브랜치의 homeserver.svg 를 읽음. main 에는 커밋이 생기지 않음
+name: 홈서버 상태 카드
+
+on:
+  schedule:
+    - cron: "17 * * * *" # 매시 17분
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/homeserver-card.yml
+      - .github/scripts/homeserver-card.mjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: homeserver-card
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 상태 카드 그리기
+        run: node .github/scripts/homeserver-card.mjs dist/homeserver.svg
+
+      # 잔디 뱀의 output 브랜치는 매번 통째로 덮어써서 같이 쓰지 않고 브랜치를 따로 둠
+      - name: homeserver 브랜치에 올리기
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: homeserver
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore(homeserver): 상태 카드 갱신함"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
