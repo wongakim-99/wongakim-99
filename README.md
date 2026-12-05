@@ -13,8 +13,8 @@
 
 <br/>
 
-<a href="https://gawon-dev.tail7c7524.ts.net"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-gawon--dev-2340C2?style=for-the-badge&labelColor=2B3137" alt="포트폴리오" /></a>
-<a href="https://gawon-dev.tail7c7524.ts.net/blog"><img src="https://img.shields.io/badge/%EB%B8%94%EB%A1%9C%EA%B7%B8-gawon--log-B83280?style=for-the-badge&labelColor=2B3137" alt="블로그" /></a>
+<a href="https://gawondev.com"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-gawon--dev-2340C2?style=for-the-badge&labelColor=2B3137" alt="포트폴리오" /></a>
+<a href="https://gawondev.com/blog"><img src="https://img.shields.io/badge/%EB%B8%94%EB%A1%9C%EA%B7%B8-gawon--log-B83280?style=for-the-badge&labelColor=2B3137" alt="블로그" /></a>
 
 <a href="mailto:kgw1999zz@naver.com"><img src="https://img.shields.io/badge/%EB%A9%94%EC%9D%BC-kgw1999zz%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="메일" /></a>
 <img src="https://img.shields.io/badge/%ED%9A%8C%EC%82%AC-CSLEE-2340C2?style=flat-square" alt="회사" />
@@ -144,31 +144,31 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0b0228f9c2e85832d1c14c"><img src="assets/blog/6c48052ea9a92e25213226be.png" width="100%" alt="친구에게 홈서버 한 칸 빌려주기" /></a><br/>
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0b0228f9c2e85832d1c14c"><b>친구에게 홈서버 한 칸 빌려주기</b></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0b0228f9c2e85832d1c14c"><img src="assets/blog/6c48052ea9a92e25213226be.png" width="100%" alt="친구에게 홈서버 한 칸 빌려주기" /></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0b0228f9c2e85832d1c14c"><b>친구에게 홈서버 한 칸 빌려주기</b></a><br/>
       <sub>2026-11-29 · 홈서버 · LXD · Tailscale</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0a968df9c2e85832d1bf7b"><img src="assets/blog/d94332d58d683832ed9fce0e.png" width="100%" alt="GPU까지 가는 길에 관문이 두 개 있었다." /></a><br/>
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0a968df9c2e85832d1bf7b"><b>GPU까지 가는 길에 관문이 두 개 있었다.</b></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0a968df9c2e85832d1bf7b"><img src="assets/blog/d94332d58d683832ed9fce0e.png" width="100%" alt="GPU까지 가는 길에 관문이 두 개 있었다." /></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0a968df9c2e85832d1bf7b"><b>GPU까지 가는 길에 관문이 두 개 있었다.</b></a><br/>
       <sub>2026-11-28 · 아키텍처 · 개발</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0307be9477755743db7d5d"><img src="assets/blog/dd042205a76005855c1316c5.png" width="100%" alt="Kafka는 왜 필요한가" /></a><br/>
-      <a href="https://gawon-dev.tail7c7524.ts.net/blog/posts/6b0307be9477755743db7d5d"><b>Kafka는 왜 필요한가</b></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0307be9477755743db7d5d"><img src="assets/blog/dd042205a76005855c1316c5.png" width="100%" alt="Kafka는 왜 필요한가" /></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b0307be9477755743db7d5d"><b>Kafka는 왜 필요한가</b></a><br/>
       <sub>2026-11-23 · 공부 노트 · Kafka · 아키텍처</sub>
     </td>
   </tr>
 </table>
 <!-- BLOG-POSTS:END -->
 
-<p align="right"><a href="https://gawon-dev.tail7c7524.ts.net/blog">gawon-log에서 더 보기 →</a></p>
+<p align="right"><a href="https://gawondev.com/blog">gawon-log에서 더 보기 →</a></p>
 
 <br/>
 
 ## 홈서버
 
-<a href="https://gawon-dev.tail7c7524.ts.net"><img src="https://raw.githubusercontent.com/wongakim-99/wongakim-99/homeserver/homeserver.svg" width="100%" alt="홈서버 gawon-dev 상태" /></a>
+<a href="https://gawondev.com"><img src="https://raw.githubusercontent.com/wongakim-99/wongakim-99/homeserver/homeserver.svg" width="100%" alt="홈서버 gawon-dev 상태" /></a>
 
 <br/>
 

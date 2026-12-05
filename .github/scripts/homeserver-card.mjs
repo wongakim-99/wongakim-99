@@ -3,7 +3,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const SITE = 'https://gawon-dev.tail7c7524.ts.net';
+const SITE = 'https://gawondev.com';
 const OUT = process.argv[2] ?? 'dist/homeserver.svg';
 const TIMEOUT_MS = 15_000;
 const RETRIES = 3;

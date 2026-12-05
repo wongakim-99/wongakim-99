@@ -7,7 +7,7 @@ import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
-const SITE = 'https://gawon-dev.tail7c7524.ts.net';
+const SITE = 'https://gawondev.com';
 const README = 'README.md';
 const COVER_DIR = 'assets/blog';
 const NO_COVER = 'no-cover.png';
