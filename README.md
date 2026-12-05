@@ -112,24 +112,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/wongakim-99/portfolio"><img src="https://opengraph.githubassets.com/gawon/wongakim-99/portfolio" width="100%" alt="portfolio" /></a><br/>
+      <a href="https://github.com/wongakim-99/portfolio"><img src="assets/projects/wongakim-99__portfolio.png" width="100%" alt="portfolio" /></a><br/>
       <a href="https://github.com/wongakim-99/portfolio"><b>portfolio</b></a> · 홈서버에서 직접 운영하는 소개 · 포트폴리오 · 블로그 사이트<br/>
       <sub>Next.js · NestJS · MongoDB</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/SMU-TtokTtok/backend"><img src="https://opengraph.githubassets.com/gawon/SMU-TtokTtok/backend" width="100%" alt="똑똑" /></a><br/>
+      <a href="https://github.com/SMU-TtokTtok/backend"><img src="assets/projects/SMU-TtokTtok__backend.png" width="100%" alt="똑똑" /></a><br/>
       <a href="https://github.com/SMU-TtokTtok/backend"><b>똑똑</b></a> · 상명대학교 리크루팅 서비스<br/>
       <sub>Java · Spring Boot</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/CCT-BEST-OF-BEST/beneficial-be"><img src="https://opengraph.githubassets.com/gawon/CCT-BEST-OF-BEST/beneficial-be" width="100%" alt="이로운" /></a><br/>
+      <a href="https://github.com/CCT-BEST-OF-BEST/beneficial-be"><img src="assets/projects/CCT-BEST-OF-BEST__beneficial-be.png" width="100%" alt="이로운" /></a><br/>
       <a href="https://github.com/CCT-BEST-OF-BEST/beneficial-be"><b>이로운</b></a> · 충청톤 · AI 기반 초등 돌봄반 한국어 교육 플랫폼<br/>
       <sub>FastAPI · RAG</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/wongakim-99/pawpong_backend"><img src="https://opengraph.githubassets.com/gawon/wongakim-99/pawpong_backend" width="100%" alt="Pawpong" /></a><br/>
+      <a href="https://github.com/wongakim-99/pawpong_backend"><img src="assets/projects/wongakim-99__pawpong_backend.png" width="100%" alt="Pawpong" /></a><br/>
       <a href="https://github.com/wongakim-99/pawpong_backend"><b>Pawpong</b></a> · 믿을 수 있는 반려동물 브리더와 입양자 연결 서비스<br/>
       <sub>NestJS · MongoDB</sub>
     </td>

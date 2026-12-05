@@ -15,8 +15,9 @@ on:
 permissions:
   contents: write
 
+# 프로젝트 카드 워크플로와 같이 main 에 올리므로 한 번에 하나씩만 돌게 묶음
 concurrency:
-  group: blog-posts
+  group: readme-main-bot
   cancel-in-progress: false
 
 jobs:
