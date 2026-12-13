@@ -144,8 +144,8 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><img src="assets/blog/9c50cbb888b61f9b20d6d8f2.png" width="100%" alt="도메인을 연 날 찾아온 '방문자' 셋은 사람이 아니었다" /></a><br/>
-      <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><b>도메인을 연 날 찾아온 '방문자' 셋은 사람이 아니었다</b></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><img src="assets/blog/9c50cbb888b61f9b20d6d8f2.png" width="100%" alt="도메인을 연 날 찾아온 방문자 셋은 사람이 아니었다" /></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><b>도메인을 연 날 찾아온 방문자 셋은 사람이 아니었다</b></a><br/>
       <sub>2026-12-13 · 보안 · 봇 방어 · 홈서버</sub>
     </td>
     <td width="33%" valign="top">
