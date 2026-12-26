@@ -144,6 +144,11 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://gawondev.com/blog/posts/6b2fae15016d6e5689da8ce7"><img src="assets/blog/b2afa65678127d0aad13db6a.png" width="100%" alt="개발자의 AI 에이전트를 활용한 3D 캐릭터를 만든 과정" /></a><br/>
+      <a href="https://gawondev.com/blog/posts/6b2fae15016d6e5689da8ce7"><b>개발자의 AI 에이전트를 활용한 3D 캐릭터를 만든 과정</b></a><br/>
+      <sub>2026-12-26 · AI 에이전트 · Claude Code · Tripo</sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><img src="assets/blog/9c50cbb888b61f9b20d6d8f2.png" width="100%" alt="도메인을 연 날 찾아온 방문자 셋은 사람이 아니었다" /></a><br/>
       <a href="https://gawondev.com/blog/posts/6b1d7fa2b39c67cebef69b6b"><b>도메인을 연 날 찾아온 방문자 셋은 사람이 아니었다</b></a><br/>
       <sub>2026-12-13 · 보안 · 봇 방어 · 홈서버</sub>
@@ -152,11 +157,6 @@
       <a href="https://gawondev.com/blog/posts/6b0b0228f9c2e85832d1c14c"><img src="assets/blog/6c48052ea9a92e25213226be.png" width="100%" alt="친구에게 홈서버 한 칸 빌려주기" /></a><br/>
       <a href="https://gawondev.com/blog/posts/6b0b0228f9c2e85832d1c14c"><b>친구에게 홈서버 한 칸 빌려주기</b></a><br/>
       <sub>2026-11-29 · 홈서버 · LXD · Tailscale</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://gawondev.com/blog/posts/6b0a968df9c2e85832d1bf7b"><img src="assets/blog/d94332d58d683832ed9fce0e.png" width="100%" alt="GPU까지 가는 길에 관문이 두 개 있었다." /></a><br/>
-      <a href="https://gawondev.com/blog/posts/6b0a968df9c2e85832d1bf7b"><b>GPU까지 가는 길에 관문이 두 개 있었다.</b></a><br/>
-      <sub>2026-11-28 · 아키텍처 · 개발</sub>
     </td>
   </tr>
 </table>
